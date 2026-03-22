@@ -1,11 +1,11 @@
-import { createRequestHandler } from "@react-router/express";
-import { drizzle } from "drizzle-orm/postgres-js";
+import "react-router";
 import express from "express";
 import postgres from "postgres";
-import "react-router";
+import { drizzle } from "drizzle-orm/postgres-js";
+import { createRequestHandler } from "@react-router/express";
 
-import { DatabaseContext } from "~/database/context";
 import * as schema from "~/database/schema";
+import { DatabaseContext } from "~/database/context";
 
 declare module "react-router" {
   interface AppLoadContext {

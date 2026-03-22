@@ -20,6 +20,7 @@
     "baseUrl": ".",
     "rootDirs": [".", "./.react-router/types"],
     "paths": {
+      "@/*": ["./app/*"],
       "~/database/*": ["./database/*"],
       "~/*": ["./app/*"]
     },
